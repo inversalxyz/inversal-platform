@@ -26,7 +26,7 @@ const RESOURCES: LinkItem[] = [
 ];
 
 const COMPANY: LinkItem[] = [
-  { label: "X / @inversalxyz", href: "https://x.com/inversalxyz" },
+  { label: "X / @inversaldotxyz", href: "https://x.com/inversaldotxyz" },
 ];
 
 export function Footer() {

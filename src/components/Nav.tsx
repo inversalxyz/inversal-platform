@@ -11,7 +11,7 @@ const NAV_ITEMS = [
   { label: "Product", href: "/#features" },
   { label: "Who it's for", href: "/#use-cases" },
   { label: "Docs", href: "https://docs.inversal.xyz" },
-  { label: <XLogo className="h-4 w-4" />, href: "https://x.com/inversalxyz" },
+  { label: <XLogo className="h-4 w-4" />, href: "https://x.com/inversaldotxyz" },
 ];
 
 export function Nav() {

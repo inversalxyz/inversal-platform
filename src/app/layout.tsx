@@ -68,7 +68,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    site: "@inversalxyz",
+    site: "@inversaldotxyz",
     title: "Inversal | Pay the machine, not the middleman",
     description:
       "Inversal connects your AI tools directly to independent GPUs. Pay each machine in USDC on Solana, answer by answer, with a 0% protocol fee.",

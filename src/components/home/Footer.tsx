@@ -17,7 +17,7 @@ const developerLinks = [
 ];
 
 const socialLinks = [
-  { label: "X", href: "https://x.com/inversalxyz", Icon: XLogo },
+  { label: "X", href: "https://x.com/inversaldotxyz", Icon: XLogo },
 ];
 
 export function Footer() {

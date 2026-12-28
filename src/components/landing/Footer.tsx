@@ -22,7 +22,7 @@ const columns: { heading: string; links: FooterLink[] }[] = [
   },
   {
     heading: "Follow",
-    links: [{ label: "X / @inversalxyz", href: "https://x.com/inversalxyz", external: true }],
+    links: [{ label: "X / @inversaldotxyz", href: "https://x.com/inversaldotxyz", external: true }],
   },
 ];
 
